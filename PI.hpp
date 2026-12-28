@@ -1,6 +1,6 @@
 #pragma once // 头文件包含保护
 
-#include "../common/type.hpp"
+#include "type.hpp"
 
 // 放大精度查 BASES //
 #include "BigNum.hpp" // 里面啥都有

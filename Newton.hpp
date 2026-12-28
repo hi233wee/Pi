@@ -1,6 +1,6 @@
 #pragma once // 头文件包含保护
 
-#include "../common/type.hpp"
+#include "type.hpp"
 #include "BigNum.hpp"
 #include "log2.hpp"
 
